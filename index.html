@@ -191,6 +191,7 @@
     }
     .area-card { background: var(--bg); padding: 44px 36px; transition: background 0.25s; }
     .area-card:hover { background: var(--navy-light); }
+    .area-card:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
     .area-icon { font-size: 24px; margin-bottom: 20px; opacity: 0.85; }
     .area-card h3 { font-size: 19px; font-weight: 600; margin-bottom: 14px; color: var(--navy); letter-spacing: -0.01em; }
     .area-card p { font-size: 13.5px; color: var(--gray); line-height: 1.75; }
@@ -234,6 +235,7 @@
     .servicios-grid { margin-top: 56px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); }
     .servicio-card { background: var(--bg); padding: 40px 34px; border-top: 2px solid transparent; transition: border-color 0.25s; }
     .servicio-card:hover { border-top-color: var(--navy); }
+    .servicio-card:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
     .serv-num { font-size: 11px; color: var(--gray-light); letter-spacing: 0.14em; margin-bottom: 18px; font-weight: 500; }
     .servicio-card h3 { font-size: 17px; font-weight: 600; margin-bottom: 12px; color: var(--navy); letter-spacing: -0.01em; }
     .servicio-card p { font-size: 13px; color: var(--gray); line-height: 1.75; }
@@ -472,6 +474,11 @@
         <h3>Investigaciones internas</h3>
         <p>Investigación de fraudes, conflictos entre socios, apropiación indebida y situaciones con dimensión penal empresarial o transnacional.</p>
       </div>
+      <div class="servicio-card">
+        <div class="serv-num">07</div>
+        <h3>Derecho Laboral & ART</h3>
+        <p>Asesoramiento laboral para empresas y trabajadores: contratos, despidos y liquidaciones. Gestión de siniestros y trámites ante las ART.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -518,6 +525,18 @@
           <span class="tag">CNV</span>
           <span class="tag">Smart contracts</span>
           <span class="tag">Tokenización</span>
+        </div>
+      </div>
+      <div class="area-card">
+        <div class="area-icon">⚒️</div>
+        <h3>Derecho Laboral</h3>
+        <p>Asesoramiento en relaciones de trabajo, contratos, despidos y convenios colectivos. Gestión integral de siniestros y trámites ante las ART.</p>
+        <div class="area-tags">
+          <span class="tag">Contratos laborales</span>
+          <span class="tag">Despidos</span>
+          <span class="tag">Convenios colectivos</span>
+          <span class="tag">ART</span>
+          <span class="tag">Accidentes de trabajo</span>
         </div>
       </div>
     </div>
